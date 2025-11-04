@@ -1,0 +1,832 @@
+fileFormatVersion: 2
+guid: 1ffa8612e66ff4ab1ae2031e1878b6d8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3685796454190586156
+    second: Spelmanite_256x256_0
+  - first:
+      213: 5345857211185230974
+    second: Spelmanite_256x256_1
+  - first:
+      213: -8097492062947818855
+    second: Spelmanite_256x256_2
+  - first:
+      213: 7182114828430406702
+    second: Spelmanite_256x256_3
+  - first:
+      213: -3326524214847422067
+    second: Spelmanite_256x256_4
+  - first:
+      213: -9197553035853804390
+    second: Spelmanite_256x256_5
+  - first:
+      213: -6896364386855738813
+    second: Spelmanite_256x256_6
+  - first:
+      213: -2093490549757387830
+    second: Spelmanite_256x256_7
+  - first:
+      213: -3341331923935090431
+    second: Spelmanite_256x256_8
+  - first:
+      213: 7013930491765998860
+    second: Spelmanite_256x256_9
+  - first:
+      213: -9074465154987777415
+    second: Spelmanite_256x256_10
+  - first:
+      213: -1779254736978840504
+    second: Spelmanite_256x256_11
+  - first:
+      213: -5520503200623998162
+    second: Spelmanite_256x256_12
+  - first:
+      213: 2751194721495326703
+    second: Spelmanite_256x256_13
+  - first:
+      213: -2277276237801855163
+    second: Spelmanite_256x256_14
+  - first:
+      213: -8111170054745824916
+    second: Spelmanite_256x256_15
+  - first:
+      213: 6686156248311768167
+    second: Spelmanite_256x256_16
+  - first:
+      213: -8737592199560875604
+    second: Spelmanite_256x256_17
+  - first:
+      213: -3000313756239240716
+    second: Spelmanite_256x256_18
+  - first:
+      213: 3754812217743888901
+    second: Spelmanite_256x256_19
+  - first:
+      213: -1908274629929706352
+    second: Spelmanite_256x256_20
+  - first:
+      213: 4680913575124421254
+    second: Spelmanite_256x256_21
+  - first:
+      213: 6159545422584195111
+    second: Spelmanite_256x256_22
+  - first:
+      213: -5823323825698924766
+    second: Spelmanite_256x256_23
+  - first:
+      213: 6761911725857671057
+    second: Spelmanite_256x256_24
+  - first:
+      213: 6886353076066165676
+    second: Spelmanite_256x256_25
+  - first:
+      213: -5142983108189754296
+    second: Spelmanite_256x256_26
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Spelmanite_256x256_0
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 787
+        width: 62
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c299c6ec854962330800000000000000
+      internalID: 3685796454190586156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spelmanite_256x256_1
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 788
+        width: 57
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e74f7ac5fcc403a40800000000000000
+      internalID: 5345857211185230974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spelmanite_256x256_2
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 785
+        width: 56
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99243700fddef9f80800000000000000
+      internalID: -8097492062947818855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spelmanite_256x256_3
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 785
+        width: 58
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e24f8ac426ffba360800000000000000
+      internalID: 7182114828430406702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spelmanite_256x256_4
+      rect:
+        serializedVersion: 2
+        x: 1126
+        y: 787
+        width: 59
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d81c84de9dfc5d1d0800000000000000
+      internalID: -3326524214847422067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spelmanite_256x256_5
+      rect:
+        serializedVersion: 2
+        x: 1381
+        y: 787
+        width: 60
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9c4e1f9e3abb5080800000000000000
+      internalID: -9197553035853804390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spelmanite_256x256_6
+      rect:
+        serializedVersion: 2
+        x: 1638
+        y: 786
+        width: 56
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3422fcfe0213b40a0800000000000000
+      internalID: -6896364386855738813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spelmanite_256x256_7
+      rect:
+        serializedVersion: 2
+        x: 1891
+        y: 787
+        width: 59
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acbd211df6d62f2e0800000000000000
+      internalID: -2093490549757387830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spelmanite_256x256_8
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 531
+        width: 63
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1092d2d715431a1d0800000000000000
+      internalID: -3341331923935090431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spelmanite_256x256_9
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 532
+        width: 129
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c054ef0fe9c765160800000000000000
+      internalID: 7013930491765998860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spelmanite_256x256_10
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 529
+        width: 156
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9722b462506011280800000000000000
+      internalID: -9074465154987777415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spelmanite_256x256_11
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 530
+        width: 116
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 844f17d5e31de47e0800000000000000
+      internalID: -1779254736978840504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spelmanite_256x256_12
+      rect:
+        serializedVersion: 2
+        x: 1127
+        y: 531
+        width: 61
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2b4661869b3363b0800000000000000
+      internalID: -5520503200623998162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spelmanite_256x256_13
+      rect:
+        serializedVersion: 2
+        x: 1364
+        y: 531
+        width: 126
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fef98a2d5053e2620800000000000000
+      internalID: 2751194721495326703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spelmanite_256x256_14
+      rect:
+        serializedVersion: 2
+        x: 1595
+        y: 530
+        width: 150
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 547e166c35d7560e0800000000000000
+      internalID: -2277276237801855163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spelmanite_256x256_15
+      rect:
+        serializedVersion: 2
+        x: 1858
+        y: 531
+        width: 114
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c61e61e5fc55f6f80800000000000000
+      internalID: -8111170054745824916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spelmanite_256x256_16
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 275
+        width: 62
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 764a16ddeaff9cc50800000000000000
+      internalID: 6686156248311768167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spelmanite_256x256_17
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 276
+        width: 57
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca133f03036ddb680800000000000000
+      internalID: -8737592199560875604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spelmanite_256x256_18
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 273
+        width: 56
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f164a8f88ebc56d0800000000000000
+      internalID: -3000313756239240716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spelmanite_256x256_19
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 273
+        width: 58
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 502dbe471d5cb1430800000000000000
+      internalID: 3754812217743888901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spelmanite_256x256_20
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 275
+        width: 59
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09c5625a5527485e0800000000000000
+      internalID: -1908274629929706352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spelmanite_256x256_21
+      rect:
+        serializedVersion: 2
+        x: 1375
+        y: 275
+        width: 60
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68a48959812f5f040800000000000000
+      internalID: 4680913575124421254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spelmanite_256x256_22
+      rect:
+        serializedVersion: 2
+        x: 1634
+        y: 274
+        width: 56
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 728a30b5de91b7550800000000000000
+      internalID: 6159545422584195111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spelmanite_256x256_23
+      rect:
+        serializedVersion: 2
+        x: 1890
+        y: 275
+        width: 59
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 227952575d56f2fa0800000000000000
+      internalID: -5823323825698924766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spelmanite_256x256_24
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 22
+        width: 81
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1978b4673e227dd50800000000000000
+      internalID: 6761911725857671057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spelmanite_256x256_25
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 22
+        width: 59
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca3a7d023ad319f50800000000000000
+      internalID: 6886353076066165676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spelmanite_256x256_26
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 22
+        width: 81
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84ce38e9c1470a8b0800000000000000
+      internalID: -5142983108189754296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Spelmanite_256x256_0: 3685796454190586156
+      Spelmanite_256x256_1: 5345857211185230974
+      Spelmanite_256x256_10: -9074465154987777415
+      Spelmanite_256x256_11: -1779254736978840504
+      Spelmanite_256x256_12: -5520503200623998162
+      Spelmanite_256x256_13: 2751194721495326703
+      Spelmanite_256x256_14: -2277276237801855163
+      Spelmanite_256x256_15: -8111170054745824916
+      Spelmanite_256x256_16: 6686156248311768167
+      Spelmanite_256x256_17: -8737592199560875604
+      Spelmanite_256x256_18: -3000313756239240716
+      Spelmanite_256x256_19: 3754812217743888901
+      Spelmanite_256x256_2: -8097492062947818855
+      Spelmanite_256x256_20: -1908274629929706352
+      Spelmanite_256x256_21: 4680913575124421254
+      Spelmanite_256x256_22: 6159545422584195111
+      Spelmanite_256x256_23: -5823323825698924766
+      Spelmanite_256x256_24: 6761911725857671057
+      Spelmanite_256x256_25: 6886353076066165676
+      Spelmanite_256x256_26: -5142983108189754296
+      Spelmanite_256x256_3: 7182114828430406702
+      Spelmanite_256x256_4: -3326524214847422067
+      Spelmanite_256x256_5: -9197553035853804390
+      Spelmanite_256x256_6: -6896364386855738813
+      Spelmanite_256x256_7: -2093490549757387830
+      Spelmanite_256x256_8: -3341331923935090431
+      Spelmanite_256x256_9: 7013930491765998860
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
